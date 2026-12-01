@@ -1,0 +1,13 @@
+name = "FPS Overlay"
+filename = "FpsOverlay-neoforge-1.21.1-5.5.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/j0IQ4hjv/versions/o2Y164Xb/FpsOverlay-neoforge-1.21.1-5.5.jar"
+hash-format = "sha512"
+hash = "e1e539e23ab4e423797009e257d2129e49653b55b0717d8fad24184b397144969f6f95b94ed45fb4be15af8a81dbdc7be7b74fc9b962479d1f15d750bcec7808"
+
+[update]
+[update.modrinth]
+mod-id = "j0IQ4hjv"
+version = "o2Y164Xb"

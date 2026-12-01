@@ -1,0 +1,13 @@
+[general]
+	#Allows custom weapons to appear in loot chests.
+	enableCustomLootTables = true
+	#Allows entities to spawn with custom weapons.
+	enableEntityMeleeEquipment = true
+	#Allows entities in Trial Chambers to spawn with custom weapons.
+	enableTrialChamberMeleeEquipment = true
+	#Enables custom weaponsmith trades.
+	enableWeaponsmithTrades = true
+	#Enables alternate two-handed sword handling.
+	altTwoHandedSwordHandling = false
+	#Prevents axes from taking extra durability.
+	disableExtraDurabilityDamageForAxes = true

@@ -1,0 +1,13 @@
+name = "Expanded Armor Enchantings"
+filename = "expanded-armor-enchantings-1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/atlwQDmH/versions/20r4BpyC/expanded-armor-enchantings-1.0.jar"
+hash-format = "sha512"
+hash = "a749b827716cf73476e585b20106c9e034cdda255e89fedd061bb4ad1586fe1921f5324104ad1a149f46be210dc3068941f490825d86c4c15a140c2c6f4498d3"
+
+[update]
+[update.modrinth]
+mod-id = "atlwQDmH"
+version = "20r4BpyC"

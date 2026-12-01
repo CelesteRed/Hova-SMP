@@ -1,0 +1,13 @@
+name = "Simple-Warp-Tpa-Home-Back"
+filename = "simple-warp-tpa-home-back-neoforge-1.3-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4Ywm3d1c/versions/ieURGaWl/simple-warp-tpa-home-back-neoforge-1.3-1.21.1.jar"
+hash-format = "sha512"
+hash = "b6ea315d129437c91ca535a7303f257ac33625328a2cc30290d67015673d8dfe4efdfcf35d0043f67ddef9d4657a70f49294ea2ad737a44d97e7c7515dcb9492"
+
+[update]
+[update.modrinth]
+mod-id = "4Ywm3d1c"
+version = "ieURGaWl"

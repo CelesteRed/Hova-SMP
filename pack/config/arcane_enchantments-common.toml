@@ -1,0 +1,187 @@
+[soul_capture]
+	#Disable to turn off Soul Capture effects.
+	enabled = true
+	#Chance divisor. Higher = rarer drops.
+	#baseChance = level / divisor
+	#
+	#  divisor 1000:  Level 1 = 0.1%,  Level 10 = 1.0%
+	#  divisor 10000: Level 1 = 0.01%, Level 10 = 0.1%
+	#
+	#Final chance also multiplied by HP modifier (see below).
+	# Default: 1000.0
+	# Range: 1.0 ~ 1000000.0
+	baseDivisor = 1000.0
+	#Reference HP. Mobs at this HP get 1.0 modifier.
+	#Weaker mobs (HP < this) get bonus; tougher mobs get less.
+	#hpMod = minHP / mobHP
+	#
+	#  4 HP (chicken):  2.5,   6 HP (bat):    1.67
+	#  10 HP (pig):     1.0,   20 HP (zombie): 0.5
+	#  100 HP:          0.1,   300 HP (Wither): 0.033
+	# Default: 10.0
+	# Range: 1.0 ~ 1000.0
+	minHpForFullChance = 10.0
+	#Enable mob blacklist below.
+	blacklistEnabled = false
+	#Mob IDs that can't be captured.
+	#Example: ["minecraft:ender_dragon", "minecraft:wither"]
+	blacklist = []
+
+[vampiric_bite]
+	#Disable to turn off Vampiric Bite effects.
+	enabled = true
+	#Lifesteal per level. heal = damage * level * this.
+	#No cap. Ignores undead.
+	#
+	#  Level 1: 5%,  Level 3: 15%,  Level 5 (Apotheosis): 25%
+	# Default: 0.05
+	# Range: 0.001 ~ 0.5
+	lifestealPerLevel = 0.05
+	#Fiery Blood drop chance from burning TF mobs.
+	#Level 4+ only (needs Apotheosis/Quark). Default: 1%.
+	# Default: 0.01
+	# Range: 0.001 ~ 1.0
+	fieryBloodDropChance = 0.01
+
+[hungry_steel]
+	#Disable to turn off Hungry Steel effects.
+	enabled = true
+	#Durability per nutrition per level. repair = nutrition * level * this.
+	#Incompatible with Mending. Food goes to repair, not hunger.
+	#
+	#  Steak (8 nutr): Level 1 = 8,  Level 2 = 16 durability
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	baseRate = 1.0
+
+[indestructibility]
+	#NOTE: since 1.21 the effect is data-driven (item_damage = 0 in the enchantment JSON),
+	#so this toggle has no effect on already-enchanted items. Kept for reference.
+	enabled = true
+
+[executioner]
+	#Disable to turn off Executioner effects.
+	enabled = true
+	#Bonus damage per level to mobs below HP threshold.
+	#multiplier = 1.0 + level * this
+	#
+	#  I: +5%,  II: +10%,  III: +15%,  IV: +20%
+	# Default: 0.05
+	# Range: 0.01 ~ 0.5
+	damageBonusPerLevel = 0.05
+	#Target must be below this % of max HP for the bonus to apply.
+	#Default: 0.20 (20%).
+	# Default: 0.2
+	# Range: 0.05 ~ 0.5
+	hpThreshold = 0.2
+
+[vein_miner]
+	#Disable to turn off Vein Miner effects.
+	enabled = true
+	#Max blocks = this * 2^(level-1).
+	#
+	#  I: 8,  II: 16,  III: 32,  IV: 64 (Apotheosis),  V: 128
+	# Default: 8
+	# Range: 1 ~ 64
+	baseBlocks = 8
+	#Require Shift to vein mine. False = always active.
+	requireSneak = true
+
+[stone_miner]
+	#Disable to turn off Stone Miner effects.
+	enabled = true
+	#Max blocks = this * 2^(level-1).
+	#
+	#  I: 8,  II: 16,  III: 32,  IV: 64 (Apotheosis),  V: 128
+	# Default: 8
+	# Range: 1 ~ 64
+	baseBlocks = 8
+	#Require Shift to stone mine. False = always active.
+	requireSneak = true
+
+[ravenous_edge]
+	#Disable to turn off Ravenous Edge effects.
+	enabled = true
+	#Bonus damage per level. multiplier = 1.0 + level * this.
+	#Each hit costs hunger (see exhaustionPerHit).
+	#
+	#  I: +6%,  III: +18%,  V: +30%
+	# Default: 0.06
+	# Range: 0.01 ~ 0.5
+	damageBonusPerLevel = 0.06
+	#Exhaustion per hit per level. exhaustion = level * this.
+	#4.0 exhaustion = 1 hunger bar.
+	#
+	#  I: 0.5 (~8 hits/bar),  III: 1.5 (~3 hits/bar),  V: 2.5 (~2 hits/bar)
+	# Default: 0.5
+	# Range: 0.1 ~ 5.0
+	exhaustionPerHit = 0.5
+
+[feral_agility]
+	#Disable to turn off Feral Agility effects.
+	enabled = true
+	#Speed bonus per level (multiply total).
+	#Moving costs extra hunger (see exhaustionPerMove).
+	#
+	#  I: +4%,  III: +12%,  V: +20% (~ Speed I potion)
+	# Default: 0.04
+	# Range: 0.01 ~ 0.2
+	speedBonusPerLevel = 0.04
+	#Exhaustion per block per level. Vanilla sprint = 0.1/block.
+	#
+	#  I: 0.02/block,  V: 0.10/block (doubles sprint cost)
+	# Default: 0.02
+	# Range: 0.005 ~ 0.5
+	exhaustionPerMove = 0.02
+
+[twilight_harvest]
+	#Disable to turn off Twilight Harvest effects. Requires Twilight Forest.
+	enabled = true
+	#Steeleaf drop chance per level from TF leaves.
+	#chance = level * this
+	#
+	#  Level 1: 2%,  Level 3: 6%,  Level 5: 10%
+	# Default: 0.02
+	# Range: 0.001 ~ 0.5
+	chancePerLevel = 0.02
+
+[neptunes_favor]
+	#Disable to turn off Neptune's Favor effects. Requires Aquaculture.
+	enabled = true
+	#Chance per level to replace catch with neptunium loot.
+	#
+	#  I: 10%,  II: 20%,  III: 30%
+	# Default: 0.1
+	# Range: 0.01 ~ 0.5
+	chancePerLevel = 0.1
+	#Guaranteed Neptunium Nugget with Neptunium Fishing Rod
+	#at high enchantment level (see nuggetBonusLevel).
+	nuggetBonusEnabled = true
+	#Min level for guaranteed nugget. Needs Neptunium Fishing Rod.
+	#Default 4 (needs Apotheosis/Quark).
+	# Default: 4
+	# Range: 1 ~ 10
+	nuggetBonusLevel = 4
+
+[cei_compat]
+	#Create Enchantment Industry Printing Press settings.
+	#CEI tank default is 4000 mB. Costs above that show 'Too Expensive'.
+	#Increase tank: <world>/serverconfig/create_enchantment_industry-server.toml -> copierTankCapacity
+	#Cost multiplier for duplicating this mod's books.
+	#finalCost = baseCost * this.  1.0 = vanilla cost, 4.0 = 4x (default).
+	# Default: 4.0
+	# Range: 0.01 ~ 1000.0
+	copyBookCostMultiplier = 4.0
+	#Fixed mB cost for Indestructibility books. Overrides multiplier.
+	#0 = use multiplier instead. Default 99000 (needs huge tank).
+	# Default: 99000
+	# Range: 0 ~ 1000000
+	indestructibilityFlatCost = 99000
+
+[apotheosis_compat]
+	#Block Capturing (Apothic Spawners) from chest loot, anvil, trades, pickups.
+	#Disable to let Soul Capture and Capturing coexist.
+	#NOTE: removal from the enchanting table/trades/random loot pool is done via
+	#a static tag removal (minecraft:non_treasure) and is NOT affected by this toggle;
+	#re-add apothic_spawners:capturing to that tag with a datapack to fully restore it.
+	blockCapturing = true

@@ -1,0 +1,13 @@
+name = "Expanded Axe Enchantings"
+filename = "expanded-axe-enchantings-1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SXnnaYmz/versions/5iLJSb4U/expanded-axe-enchantings-1.0.jar"
+hash-format = "sha512"
+hash = "b30fcb9568c967e0d361ff45439ffde321029e7d2cabc2ce95ebb8eecb84699d3b54c4284d1b5fec810c25ac72bbfda1a021ae86a9ce40e5ab29f5cf074bfdbd"
+
+[update]
+[update.modrinth]
+mod-id = "SXnnaYmz"
+version = "5iLJSb4U"

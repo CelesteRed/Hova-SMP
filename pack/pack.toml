@@ -1,0 +1,13 @@
+name = "Hova SMP"
+author = "BBBHova & CelesteRed"
+version = "1.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "61d8694fca5edfdf83950209aa93b73d297079a6a15452f34345347e56ba025e"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.267"

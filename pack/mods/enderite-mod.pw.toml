@@ -1,0 +1,13 @@
+name = "Enderite Mod"
+filename = "enderitemod-neoforge-1.6.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6lvRWqbA/versions/u97vFgX6/enderitemod-neoforge-1.6.3.jar"
+hash-format = "sha512"
+hash = "a5de4e0b7fded78b66f2c3ddb1175b187c6d7d06ef1cea241ed8491af39385d5ab9456bdf4f0d54771b70ca2857ec99371dd21a0d3488cf07d10a3d956c0c46b"
+
+[update]
+[update.modrinth]
+mod-id = "6lvRWqbA"
+version = "u97vFgX6"

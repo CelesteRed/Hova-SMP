@@ -1,0 +1,13 @@
+name = "Apotheosis Addon Compat"
+filename = "apotheosis-addon-compat-1.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/wmUAkM5L/versions/R4X2x7qI/apotheosis-addon-compat-1.1.jar"
+hash-format = "sha512"
+hash = "dee0141379d282c7fb562efc8414053954b6dab1853f952c5e6590aac250cd1672e2f406a7b7e76ae213afeb212ab6f407820643ffb55d1ad43103a64d35ab33"
+
+[update]
+[update.modrinth]
+mod-id = "wmUAkM5L"
+version = "R4X2x7qI"

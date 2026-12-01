@@ -1,0 +1,13 @@
+name = "Expanded Weapon Enchantings"
+filename = "expanded-weapon-enchantings-1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/JfJDGsL5/versions/hH2sxdCL/expanded-weapon-enchantings-1.0.jar"
+hash-format = "sha512"
+hash = "db7104fa6a08fb3603e9b0db8a7fcfaa2af95e7bee2fb3339952744ce5b717680ccca05d727eccbc5b9c9e2baae195f2271fa5b030f4639fa3c05619026eb1ce"
+
+[update]
+[update.modrinth]
+mod-id = "JfJDGsL5"
+version = "hH2sxdCL"

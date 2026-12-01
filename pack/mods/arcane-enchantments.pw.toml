@@ -1,0 +1,13 @@
+name = "Arcane Enchantments"
+filename = "arcane_enchantments-1.21.1-1.3.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ODOuoV1G/versions/Dns2QgpE/arcane_enchantments-1.21.1-1.3.1.jar"
+hash-format = "sha512"
+hash = "10de976372a9db3775e8a167390a7c00603aedd0a9ed0427c0ba1c77682f5fd6980c5bbc26409d120b07fd5477f21ab5fc5c9c4e904e1917c76653e04a8e6397"
+
+[update]
+[update.modrinth]
+mod-id = "ODOuoV1G"
+version = "Dns2QgpE"

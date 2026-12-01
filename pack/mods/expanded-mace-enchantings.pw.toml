@@ -1,0 +1,13 @@
+name = "Expanded Mace Enchantings"
+filename = "expanded-mace-enchantings-1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CcN2iIMY/versions/P4UeotRW/expanded-mace-enchantings-1.0.jar"
+hash-format = "sha512"
+hash = "99e18ad05ee19962dec1c8d70d4c83518d3c84f87f5be5f2d09776a02539efea3aaf2f70ebd8572bed1860e99a8138ad855c2fce50f4f1cdf91f5c8a3588d308"
+
+[update]
+[update.modrinth]
+mod-id = "CcN2iIMY"
+version = "P4UeotRW"

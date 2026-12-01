@@ -1,0 +1,13 @@
+name = "Expanded Bow Enchantings"
+filename = "expanded-bow-enchantings-1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZZNMgY7R/versions/CiGk0Kxa/expanded-bow-enchantings-1.0.jar"
+hash-format = "sha512"
+hash = "990b740ef324e99639cfdaa1662d56a401b98e46946cc51ac29a8e82231e29ae53cf431c74f5a3a024095e35281828087d831da01f1b4351241f40a112f197a5"
+
+[update]
+[update.modrinth]
+mod-id = "ZZNMgY7R"
+version = "CiGk0Kxa"

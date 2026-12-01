@@ -1,0 +1,13 @@
+name = "Fresh Waystones Texture"
+filename = "waystones_update_7.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BcyGAwlg/versions/p9SyNNXU/waystones_update_7.zip"
+hash-format = "sha512"
+hash = "9f7356331c6cd3eebaa7f1f37a770bed1518fc9f95fd2d80cc24de5d86b1833ef971c207d59738060764e293970f947b3a05e348f6335a4a195ee57adc079c3a"
+
+[update]
+[update.modrinth]
+mod-id = "BcyGAwlg"
+version = "p9SyNNXU"
