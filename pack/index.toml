@@ -669,10 +669,6 @@ file = "config/sliceanddice-common.toml"
 hash = "8c17330d9f9804cd1540b0f442c7f7b7d1dbd3ccb3e22f6c4af222753ffd49ac"
 
 [[files]]
-file = "config/sodium-fingerprint.json"
-hash = "d5a6c84b2549d45015daa84b7707c592ed9888c2d72b8f5388d2d49174a30610"
-
-[[files]]
 file = "config/sodium-mixins.properties"
 hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 
@@ -787,10 +783,6 @@ hash = "c178564ede4fac093ae29276ee7eddcf89353e38d85327f7aa2c4006ab19e508"
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
 hash = "aa5a4d65460b8d1ec0d7fa1fa353b6f9785704dd2200c875906bfa36c2f34850"
-
-[[files]]
-file = "config/voxelsprout/report.json"
-hash = "9a84c483c2fb1ccb4ab6e8b9b67b39cc7e3fb9243451c6c6210c1ceba39d247c"
 
 [[files]]
 file = "config/voxelsprout/saves.json"
