@@ -1,0 +1,17 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "hova_taskbar_fix"
+version = "1.0.0"
+displayName = "Hova Taskbar Fix"
+authors = "CelesteRed"
+description = "Makes the Windows taskbar show the Hova SMP icon and title instead of NeoForge's loading window icon."
+
+[[dependencies.hova_taskbar_fix]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "CLIENT"

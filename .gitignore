@@ -2,3 +2,4 @@ early-fixes/build/
 dist/
 __pycache__/
 server-fixes/build/
+taskbar-fix/build/

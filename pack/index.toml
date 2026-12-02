@@ -389,6 +389,18 @@ file = "config/factory_api/common_options.json"
 hash = "a9e6f5696304dbeeb2899e5edc0d6783235c3bac06d76b7524299ae11c71755e"
 
 [[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
+
+[[files]]
+file = "config/fancymenu/customization/title_screen_layout.txt"
+hash = "5c3815fa564a1ce87fd92609a4a4a39d348dc789acc9a488e6d7a1ae8b7d1137"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "6df834ff0756d1d57f5ff20abcc8d5e716f7736fe38f83f390d5b4f539b407ab"
+
+[[files]]
 file = "config/farmersdelight-client.toml"
 hash = "a8cdc0376674d522d92d977cac5800d00c6f70ea62ea83dea59595fb232b8e3e"
 
@@ -1262,6 +1274,11 @@ hash = "83c165ee12e24f196ccea55901f668862155fdd84f3fac9e9ae931a122223391"
 metafile = true
 
 [[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "d148bdbcbbe124240edd8aad0ca8d8a082c2ea5f748236bc473bd9ecedaf5753"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
 metafile = true
@@ -1336,6 +1353,10 @@ file = "mods/hova-early-fixes-1.0.0.jar"
 hash = "12ddf4f4d4d53913b4118c93895479050aad3477d49fe90fd50c14cbfae53d6b"
 
 [[files]]
+file = "mods/hova-taskbar-fix-1.0.0.jar"
+hash = "042c8010872634bbbbee322339919fbecbc46243f737bcc08f155104de041189"
+
+[[files]]
 file = "mods/hypertube.pw.toml"
 hash = "f99e6cbd5e3f1838515edb52d3bce03c015fcabf4e160328a046816bebadba8e"
 metafile = true
@@ -1376,6 +1397,11 @@ hash = "bd5bff86bc51d20fe7588a954b90ee451e9fde418270d49b20ab72645944a8f9"
 metafile = true
 
 [[files]]
+file = "mods/konkrete.pw.toml"
+hash = "5707b722541648df013644f3b4d50083c77965d536f219df9fac5026f6103777"
+metafile = true
+
+[[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
 metafile = true
@@ -1403,6 +1429,11 @@ metafile = true
 [[files]]
 file = "mods/lootr.pw.toml"
 hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "9dff522b00f5269538d0351536f34b22384996de30be454ef1369f1b1e5c1aeb"
 metafile = true
 
 [[files]]
