@@ -1,12 +1,12 @@
 name = "Hova SMP"
 author = "BBBHova & CelesteRed"
-version = "1.0.2"
+version = "1.0.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "79b7022d621207ffa2dcb7c848a64a07e3292c5d4fb0bdb139bae81ecd5964fe"
+hash = "b4991b3fa8b6a6787eac86ee212f62491eb5300de1abf1a404b8d3bb900b840e"
 
 [versions]
 minecraft = "1.21.1"
