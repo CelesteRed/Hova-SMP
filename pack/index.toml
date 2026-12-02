@@ -1322,8 +1322,8 @@ hash = "1e5b320ad839b14df9754644d36a10bc745bf165da797b9b195136ee6b1f06a7"
 metafile = true
 
 [[files]]
-file = "mods/hova-early-fixes-1.0.0.jar"
-hash = "12ddf4f4d4d53913b4118c93895479050aad3477d49fe90fd50c14cbfae53d6b"
+file = "mods/hova-early-fixes-1.0.1.jar"
+hash = "fc07f686f09a6939addfcfb1306f31b00aaa6c3b52f8d0b2e4dcd3ae89df0427"
 
 [[files]]
 file = "mods/hova-server-fixes-1.0.0.jar"

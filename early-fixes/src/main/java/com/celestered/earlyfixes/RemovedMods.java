@@ -15,6 +15,8 @@ import java.util.Locale;
 final class RemovedMods {
     /** Lowercase filename prefixes of mods that are no longer part of Hova SMP. Add a prefix here when a mod is removed from the pack. */
     private static final String[] PREFIXES = {
+            // 1.0.2: replaced by Sable: Ragdoll Corpse (they all grabbed death drops)
+            "corpse-neoforge-", "gravestone-neoforge-", "gravestone_sable_compat-",
     };
 
     private RemovedMods() {}
