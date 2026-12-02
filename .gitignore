@@ -3,3 +3,5 @@ dist/
 __pycache__/
 server-fixes/build/
 taskbar-fix/build/
+server-fixes/build/
+server-fixes/libs/

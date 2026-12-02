@@ -1,0 +1,27 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "hova_server_fixes"
+version = "1.0.0"
+displayName = "Hova Server Fixes"
+authors = "CelesteRed"
+description = "Crash fixes for the Hova SMP server: stops Sable crashing autosaves when a ragdoll's physics body was already removed."
+
+[[mixins]]
+config = "hova_server_fixes.mixins.json"
+
+[[dependencies.hova_server_fixes]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.hova_server_fixes]]
+modId = "sable"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"

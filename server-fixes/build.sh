@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+# Builds hova-server-fixes-<version>.jar into server-fixes/build/ (and pack/mods, so singleplayer gets it too).
+# Uses the Windows JDK 21 and libraries the Modrinth App already downloaded. Then: python3 tools/pack_tool.py refresh
+set -euo pipefail
+VERSION=1.0.0
+HERE="$(cd "$(dirname "$0")" && pwd)"
+JDK="/mnt/c/Program Files/Eclipse Adoptium/jdk-21.0.10.7-hotspot/bin"
+L=/mnt/c/Users/celes/AppData/Roaming/ModrinthApp/meta/libraries
+SABLE="${SABLE_JAR:-$HERE/libs/sable-neoforge-1.21.1-2.0.6.jar}"
+[ -f "$SABLE" ] || { mkdir -p "$HERE/libs"; curl -sL -o "$SABLE" "https://cdn.modrinth.com/data/T9PomCSv/versions/fg9dTRz9/sable-neoforge-1.21.1-2.0.6.jar"; }
+CP="$(wslpath -w "$SABLE")"
+for j in net/neoforged/fancymodloader/loader/4.0.45/loader-4.0.45.jar \
+         org/joml/joml/1.10.8/joml-1.10.8.jar \
+         net/fabricmc/sponge-mixin/0.15.4+mixin.0.8.7/sponge-mixin-0.15.4+mixin.0.8.7.jar \
+         org/ow2/asm/asm-tree/9.9/asm-tree-9.9.jar \
+         org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar; do
+  CP="$CP;$(wslpath -w "$L/$j")"
+done
+B="$HERE/build"; rm -rf "$B/classes"; mkdir -p "$B/classes"
+SRC=(); while IFS= read -r f; do SRC+=("$(wslpath -w "$f")"); done < <(find "$HERE/src/main/java" -name '*.java')
+"$JDK/javac.exe" --release 21 -encoding UTF-8 -proc:none -cp "$CP" -d "$(wslpath -w "$B/classes")" "${SRC[@]}"
+cp -r "$HERE/src/main/resources/." "$B/classes/"
+OUT="$B/hova-server-fixes-$VERSION.jar"; rm -f "$OUT"
+"$JDK/jar.exe" --create --file "$(wslpath -w "$OUT")" -C "$(wslpath -w "$B/classes")" .
+rm -f "$HERE/../pack/mods/"hova-server-fixes-*.jar; cp "$OUT" "$HERE/../pack/mods/"
+echo "Built $OUT and copied it to pack/mods. Run 'python3 tools/pack_tool.py refresh' next."

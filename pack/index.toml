@@ -1326,6 +1326,10 @@ file = "mods/hova-early-fixes-1.0.0.jar"
 hash = "12ddf4f4d4d53913b4118c93895479050aad3477d49fe90fd50c14cbfae53d6b"
 
 [[files]]
+file = "mods/hova-server-fixes-1.0.0.jar"
+hash = "d1f513fae02090c52f785828c78eedbbfad69a72b182ae1185977cd71d72197a"
+
+[[files]]
 file = "mods/hova-taskbar-fix-1.0.2.jar"
 hash = "11663e293a6033eb6d6d19ec82e8c4dbea2bf0f3125e9b62a9387586067dd49c"
 
