@@ -11,7 +11,7 @@ The pack **updates itself**. Every time you press Play it grabs the latest chang
 ## How to add the pack to Modrinth
 
 1. Install the [Modrinth App](https://modrinth.com/app) if you don't have it yet.
-2. Download the newest `Hova-SMP-<version>.mrpack` from [Releases](https://github.com/CelesteRed/Hova-SMP/releases/latest).
+2. Download the newest `Hova SMP <version>.mrpack` from [Releases](https://github.com/CelesteRed/Hova-SMP/releases/latest).
 3. Open the Modrinth App and click the **+** button (Create an instance).
 4. Choose **Import from file** and pick the `.mrpack` file you downloaded.
 5. Press **Play**. The first launch takes a few minutes while everything downloads.

@@ -1353,8 +1353,8 @@ file = "mods/hova-early-fixes-1.0.0.jar"
 hash = "12ddf4f4d4d53913b4118c93895479050aad3477d49fe90fd50c14cbfae53d6b"
 
 [[files]]
-file = "mods/hova-taskbar-fix-1.0.1.jar"
-hash = "fb182dd2db8780b21ecf7b53025d869119037a3bd46aa7751e69ff17b63da1c7"
+file = "mods/hova-taskbar-fix-1.0.2.jar"
+hash = "11663e293a6033eb6d6d19ec82e8c4dbea2bf0f3125e9b62a9387586067dd49c"
 
 [[files]]
 file = "mods/hypertube.pw.toml"

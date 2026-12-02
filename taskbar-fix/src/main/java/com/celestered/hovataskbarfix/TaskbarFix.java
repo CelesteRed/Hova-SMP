@@ -5,7 +5,8 @@ import java.util.Locale;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
-import net.neoforged.neoforge.client.event.ScreenEvent;
+import net.minecraft.client.Minecraft;
+import net.neoforged.neoforge.client.event.ClientTickEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import org.lwjgl.glfw.GLFW;
 import org.slf4j.Logger;
@@ -24,15 +25,22 @@ public final class TaskbarFix {
     private static final Logger LOG = LoggerFactory.getLogger("Hova Taskbar Fix");
 
     private boolean done;
+    private int readyTicks;
 
     public TaskbarFix(IEventBus modBus) {
         if (!System.getProperty("os.name", "").toLowerCase(Locale.ROOT).startsWith("windows")) return;
-        NeoForge.EVENT_BUS.addListener(this::onScreenInit);
+        NeoForge.EVENT_BUS.addListener(this::onClientTick);
     }
 
-    // The first menu opens after loading, once Custom Window Title has set the final icon and title.
-    private void onScreenInit(ScreenEvent.Init.Post event) {
+    // Runs once, a second after the loading overlay is gone, when the window has its final icon and title.
+    private void onClientTick(ClientTickEvent.Post event) {
         if (done) return;
+        Minecraft mc = Minecraft.getInstance();
+        if (mc.getOverlay() != null || mc.screen == null) {
+            readyTicks = 0;
+            return;
+        }
+        if (++readyTicks < 20) return;
         done = true;
         try {
             long window = GLFW.glfwGetCurrentContext();

@@ -7,8 +7,8 @@ unsup.jar, unsup.ini and the Relauncher config. After that, unsup keeps the inst
 sync with pack/ on GitHub, so this file only needs rebuilding for brand-new players, and
 even an old copy works (unsup catches it up on first launch).
 
-Usage:  python3 tools/build_mrpack.py              -> dist/Hova-SMP-<version>.mrpack
-        python3 tools/build_mrpack.py --modrinth    -> dist/Hova-SMP-<version>-modrinth.mrpack
+Usage:  python3 tools/build_mrpack.py              -> dist/Hova SMP <version>.mrpack
+        python3 tools/build_mrpack.py --modrinth    -> dist/Hova SMP <version>-modrinth.mrpack
                 For publishing on Modrinth: no jars in overrides (our own jars such as
                 hova-early-fixes are left out; unsup adds them on first launch from GitHub),
                 every download comes from Modrinth's CDN.
@@ -112,7 +112,7 @@ def main():
     }
 
     DIST.mkdir(exist_ok=True)
-    out = DIST / f"Hova-SMP-{version}{'-modrinth' if modrinth else ''}.mrpack"
+    out = DIST / f"Hova SMP {version}{'-modrinth' if modrinth else ''}.mrpack"
     left_out = []
     if modrinth:
         if bundle_unsup:
