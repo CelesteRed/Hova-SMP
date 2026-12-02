@@ -5,7 +5,7 @@ import java.util.Locale;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
-import net.neoforged.neoforge.client.event.ClientTickEvent;
+import net.neoforged.neoforge.client.event.ScreenEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import org.lwjgl.glfw.GLFW;
 import org.slf4j.Logger;
@@ -27,10 +27,11 @@ public final class TaskbarFix {
 
     public TaskbarFix(IEventBus modBus) {
         if (!System.getProperty("os.name", "").toLowerCase(Locale.ROOT).startsWith("windows")) return;
-        NeoForge.EVENT_BUS.addListener(this::onClientTick);
+        NeoForge.EVENT_BUS.addListener(this::onScreenInit);
     }
 
-    private void onClientTick(ClientTickEvent.Post event) {
+    // The first menu opens after loading, once Custom Window Title has set the final icon and title.
+    private void onScreenInit(ScreenEvent.Init.Post event) {
         if (done) return;
         done = true;
         try {

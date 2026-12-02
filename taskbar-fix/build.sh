@@ -3,7 +3,7 @@
 # Runs from WSL with the Windows JDK 21 and the libraries the Modrinth App already downloaded.
 # Then run: python3 tools/pack_tool.py refresh
 set -euo pipefail
-VERSION=1.0.0
+VERSION=1.0.1
 HERE="$(cd "$(dirname "$0")" && pwd)"
 JDK="/mnt/c/Program Files/Eclipse Adoptium/jdk-21.0.10.7-hotspot/bin"
 L=/mnt/c/Users/celes/AppData/Roaming/ModrinthApp/meta/libraries
