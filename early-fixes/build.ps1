@@ -1,12 +1,15 @@
 # Builds hova-early-fixes.jar and copies it into the pack.
 # Needs a JDK 17+ (javac + jar). Usage:  powershell -ExecutionPolicy Bypass -File early-fixes\build.ps1
 $ErrorActionPreference = 'Stop'
-$Version = '1.0.1'
+$Version = '1.0.2'
 
 $root = $PSScriptRoot
 $libs = Join-Path $root 'build\libs-compile'
 $classes = Join-Path $root 'build\classes'
-$out = Join-Path $root "build\hova-early-fixes-$Version.jar"
+# The file name stays hova-early-fixes-1.0.0.jar on purpose. Every .mrpack ever published contains a file with
+# this name, and unsup never deletes files it didn't install. Keeping the name means unsup overwrites that copy
+# with the new code instead of leaving a second, older copy next to it. Bump $Version (manifest) only.
+$out = Join-Path $root "build\hova-early-fixes-1.0.0.jar"
 $packMods = Join-Path $root '..\pack\mods'
 
 $deps = @{

@@ -17,6 +17,8 @@ final class RemovedMods {
     private static final String[] PREFIXES = {
             // 1.0.2: replaced by Sable: Ragdoll Corpse (they all grabbed death drops)
             "corpse-neoforge-", "gravestone-neoforge-", "gravestone_sable_compat-",
+            // Old file names of our own jars (only the current names are in the pack)
+            "hova-early-fixes-1.0.1", "hova-taskbar-fix-1.0.0", "hova-taskbar-fix-1.0.1",
     };
 
     private RemovedMods() {}
