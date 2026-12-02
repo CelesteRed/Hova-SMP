@@ -1,4 +1,4 @@
-package com.celestered.earlyfixes;
+package com.celestered.hovaearlyfixes;
 
 import cpw.mods.modlauncher.api.IEnvironment;
 import cpw.mods.modlauncher.api.ITransformationService;
@@ -38,7 +38,7 @@ public final class EarlyFixesService implements ITransformationService {
 
     @Override
     public String name() {
-        return "celeste_early_fixes";
+        return "hova_early_fixes";
     }
 
     @Override

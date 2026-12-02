@@ -1,4 +1,4 @@
-package com.celestered.earlyfixes;
+package com.celestered.hovaearlyfixes;
 
 import com.juanmuscaria.relauncher.CommandLineProvider;
 import com.juanmuscaria.relauncher.RelaunchResult;

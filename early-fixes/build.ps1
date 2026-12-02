@@ -1,15 +1,15 @@
 # Builds hova-early-fixes.jar and copies it into the pack.
 # Needs a JDK 17+ (javac + jar). Usage:  powershell -ExecutionPolicy Bypass -File early-fixes\build.ps1
 $ErrorActionPreference = 'Stop'
-$Version = '1.0.2'
+$Version = '1.1.0'
 
 $root = $PSScriptRoot
 $libs = Join-Path $root 'build\libs-compile'
 $classes = Join-Path $root 'build\classes'
-# The file name stays hova-early-fixes-1.0.0.jar on purpose. Every .mrpack ever published contains a file with
-# this name, and unsup never deletes files it didn't install. Keeping the name means unsup overwrites that copy
-# with the new code instead of leaving a second, older copy next to it. Bump $Version (manifest) only.
-$out = Join-Path $root "build\hova-early-fixes-1.0.0.jar"
+# The file name has no version on purpose: unsup replaces it in place, so an install never ends up with two copies.
+# Old .mrpacks contain hova-early-fixes-1.0.0.jar, which unsup never deletes because it didn't install it. That copy
+# uses a different package and service name, so it loads next to this one harmlessly. Bump $Version (manifest) only.
+$out = Join-Path $root "build\hova-early-fixes.jar"
 $packMods = Join-Path $root '..\pack\mods'
 
 $deps = @{
@@ -44,7 +44,7 @@ Copy-Item -Recurse -Force (Join-Path $root 'src\main\resources\*') $classes
 $manifest = Join-Path $root 'build\MANIFEST.MF'
 @"
 Manifest-Version: 1.0
-Automatic-Module-Name: com.celestered.earlyfixes
+Automatic-Module-Name: com.celestered.hovaearlyfixes
 Implementation-Title: Hova Early Fixes
 Implementation-Version: $Version
 Implementation-Vendor: CelesteRed
@@ -56,6 +56,6 @@ if (Test-Path $out) { Remove-Item $out }
 if ($LASTEXITCODE -ne 0) { throw 'jar failed' }
 
 # Replace any older copy in the pack.
-Get-ChildItem $packMods -Filter 'hova-early-fixes-*.jar' -ErrorAction SilentlyContinue | Remove-Item
+Get-ChildItem $packMods -Filter 'hova-early-fixes*.jar' -ErrorAction SilentlyContinue | Remove-Item
 Copy-Item $out $packMods
 Write-Host "Built $out and copied it to pack\mods. Run 'python3 tools\pack_tool.py refresh' next."

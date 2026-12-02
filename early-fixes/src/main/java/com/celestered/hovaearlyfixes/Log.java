@@ -1,4 +1,4 @@
-package com.celestered.earlyfixes;
+package com.celestered.hovaearlyfixes;
 
 /**
  * Plain stdout logging. The launch-tuning code runs inside Relauncher's own class loader

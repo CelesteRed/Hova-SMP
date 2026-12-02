@@ -1,4 +1,4 @@
-package com.celestered.earlyfixes;
+package com.celestered.hovaearlyfixes;
 
 import java.io.IOException;
 import java.nio.file.DirectoryStream;
@@ -19,6 +19,7 @@ final class RemovedMods {
             "corpse-neoforge-", "gravestone-neoforge-", "gravestone_sable_compat-",
             // Old file names of our own jars (only the current names are in the pack)
             "hova-early-fixes-1.0.1", "hova-taskbar-fix-1.0.0", "hova-taskbar-fix-1.0.1",
+            // (hova-early-fixes-1.0.0.jar from old .mrpacks is left alone: it is already loaded when this runs)
     };
 
     private RemovedMods() {}
