@@ -25,7 +25,24 @@ def toml_str(s):
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
+MENU_LAYOUT = PACK / "config/fancymenu/customization/title_screen_layout.txt"
+
+
+def sync_menu_version():
+    """Keep the main-menu label ("Hova SMP vX", above the Mojang text) equal to pack.toml's version."""
+    import re
+    ver = re.search(r'^version\s*=\s*"([^"]+)"', (PACK / "pack.toml").read_text(), re.M).group(1)
+    s = MENU_LAYOUT.read_text()
+    new, n = re.subn(r"source = \|\|\|Hova SMP v[^|]*\|\|\|", f"source = |||Hova SMP v{ver}|||", s)
+    if n != 1:
+        sys.exit(f"Version label not found in {MENU_LAYOUT.name}")
+    if new != s:
+        MENU_LAYOUT.write_text(new)
+        print(f"Main menu label -> Hova SMP v{ver}")
+
+
 def refresh():
+    sync_menu_version()
     ignore = set()
     pwi = PACK / ".packwizignore"
     if pwi.exists():

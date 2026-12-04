@@ -105,6 +105,48 @@ element {
   nine_slice_slider_handle_border_y = 5
 }
 
+element {
+  interactable = false
+  source = |||Hova SMP v1.0.10|||
+  source_mode = direct
+  shadow = true
+  case_mode = normal
+  enable_scrolling = false
+  auto_line_wrapping = false
+  remove_html_breaks = true
+  parse_markdown = true
+  element_type = text_v2
+  instance_identifier = hova-version-label-0001
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = bottom-right
+  x = -202
+  y = -20
+  width = 200
+  height = 10
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = hova-version-label-req-0001
+  [loading_requirement_container_meta:hova-version-label-req-0001] = [groups:][instances:]
+  enable_parallax = false
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  in_editor_color = #FFC800FF
+  advanced_posx = -2147483648
+  advanced_posy = -2147483648
+  advanced_width = -2147483648
+  advanced_height = -2147483648
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+}
+
 vanilla_button {
   button_element_executable_block_identifier = ac06f669-9005-4cc9-a107-4940685f9967-1793526625273
   [executable_block:ac06f669-9005-4cc9-a107-4940685f9967-1793526625273][type:generic] = [executables:]

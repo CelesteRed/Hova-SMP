@@ -2,13 +2,18 @@
 # Builds hova-server-fixes-<version>.jar into server-fixes/build/ (and pack/mods, so singleplayer gets it too).
 # Uses the Windows JDK 21 and libraries the Modrinth App already downloaded. Then: python3 tools/pack_tool.py refresh
 set -euo pipefail
-VERSION=1.2.0
+VERSION=1.3.0
 HERE="$(cd "$(dirname "$0")" && pwd)"
 JDK="/mnt/c/Program Files/Eclipse Adoptium/jdk-21.0.10.7-hotspot/bin"
 L=/mnt/c/Users/celes/AppData/Roaming/ModrinthApp/meta/libraries
 SABLE="${SABLE_JAR:-$HERE/libs/sable-neoforge-1.21.1-2.0.6.jar}"
 [ -f "$SABLE" ] || { mkdir -p "$HERE/libs"; curl -sL -o "$SABLE" "https://cdn.modrinth.com/data/T9PomCSv/versions/fg9dTRz9/sable-neoforge-1.21.1-2.0.6.jar"; }
 CP="$(wslpath -w "$SABLE")"
+# Simple Discord Link + CraterLib (server-only bridge) for SdlinkCommandFilterMixin
+for u in https://cdn.modrinth.com/data/Sh0YauEf/versions/gRJBLNWh/SimpleDiscordLink-Universal-3.4.5.jar \
+         https://cdn.modrinth.com/data/Nn8Wasaq/versions/e962b1SA/CraterLib-Neoforge-1.21-3.1.3.jar; do
+  f="$HERE/libs/${u##*/}"; [ -f "$f" ] || curl -sL -o "$f" "$u"; CP="$CP;$(wslpath -w "$f")"
+done
 for m in waystones-neoforge-1.21.1-21.1.47.jar balm-neoforge-1.21.1-21.0.67.jar; do
   [ -f "$HERE/libs/$m" ] || cp "/tmp/hova/server/mods/$m" "$HERE/libs/$m"
   CP="$CP;$(wslpath -w "$HERE/libs/$m")"
