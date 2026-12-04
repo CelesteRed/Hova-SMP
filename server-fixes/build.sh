@@ -2,13 +2,17 @@
 # Builds hova-server-fixes-<version>.jar into server-fixes/build/ (and pack/mods, so singleplayer gets it too).
 # Uses the Windows JDK 21 and libraries the Modrinth App already downloaded. Then: python3 tools/pack_tool.py refresh
 set -euo pipefail
-VERSION=1.0.0
+VERSION=1.1.0
 HERE="$(cd "$(dirname "$0")" && pwd)"
 JDK="/mnt/c/Program Files/Eclipse Adoptium/jdk-21.0.10.7-hotspot/bin"
 L=/mnt/c/Users/celes/AppData/Roaming/ModrinthApp/meta/libraries
 SABLE="${SABLE_JAR:-$HERE/libs/sable-neoforge-1.21.1-2.0.6.jar}"
 [ -f "$SABLE" ] || { mkdir -p "$HERE/libs"; curl -sL -o "$SABLE" "https://cdn.modrinth.com/data/T9PomCSv/versions/fg9dTRz9/sable-neoforge-1.21.1-2.0.6.jar"; }
 CP="$(wslpath -w "$SABLE")"
+for m in waystones-neoforge-1.21.1-21.1.47.jar balm-neoforge-1.21.1-21.0.67.jar; do
+  [ -f "$HERE/libs/$m" ] || cp "/tmp/hova/server/mods/$m" "$HERE/libs/$m"
+  CP="$CP;$(wslpath -w "$HERE/libs/$m")"
+done
 for j in net/neoforged/fancymodloader/loader/4.0.45/loader-4.0.45.jar \
          org/joml/joml/1.10.8/joml-1.10.8.jar \
          net/fabricmc/sponge-mixin/0.15.4+mixin.0.8.7/sponge-mixin-0.15.4+mixin.0.8.7.jar \
@@ -20,7 +24,9 @@ B="$HERE/build"; rm -rf "$B/classes"; mkdir -p "$B/classes"
 SRC=(); while IFS= read -r f; do SRC+=("$(wslpath -w "$f")"); done < <(find "$HERE/src/main/java" -name '*.java')
 "$JDK/javac.exe" --release 21 -encoding UTF-8 -proc:none -cp "$CP" -d "$(wslpath -w "$B/classes")" "${SRC[@]}"
 cp -r "$HERE/src/main/resources/." "$B/classes/"
-OUT="$B/hova-server-fixes-$VERSION.jar"; rm -f "$OUT"
+# The file name stays hova-server-fixes-1.0.0.jar so unsup replaces it in place (old .mrpacks contain that name;
+# a second copy under another name would be a duplicate mod id). The real version lives in mods.toml.
+OUT="$B/hova-server-fixes-1.0.0.jar"; rm -f "$OUT"
 "$JDK/jar.exe" --create --file "$(wslpath -w "$OUT")" -C "$(wslpath -w "$B/classes")" .
-rm -f "$HERE/../pack/mods/"hova-server-fixes-*.jar; cp "$OUT" "$HERE/../pack/mods/"
+rm -f "$HERE/../pack/mods/"hova-server-fixes*.jar; cp "$OUT" "$HERE/../pack/mods/"
 echo "Built $OUT and copied it to pack/mods. Run 'python3 tools/pack_tool.py refresh' next."

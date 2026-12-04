@@ -4,10 +4,10 @@ license = "MIT"
 
 [[mods]]
 modId = "hova_server_fixes"
-version = "1.0.0"
+version = "1.1.0"
 displayName = "Hova Server Fixes"
 authors = "CelesteRed"
-description = "Crash fixes for the Hova SMP server: stops Sable crashing autosaves when a ragdoll's physics body was already removed."
+description = "Fixes for the Hova SMP server: stops Sable crashing autosaves on removed ragdoll bodies, and stops waystones being sent to everyone as Xaero waypoints."
 
 [[mixins]]
 config = "hova_server_fixes.mixins.json"
