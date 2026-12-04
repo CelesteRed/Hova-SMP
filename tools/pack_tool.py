@@ -25,6 +25,42 @@ def toml_str(s):
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
+OBSOLETE = PACK / "config/hova/obsolete-mods.txt"
+
+
+def current_jar_names():
+    import re
+    names = {p.name for p in (PACK / "mods").glob("*.jar")}
+    for p in (PACK / "mods").glob("*.pw.toml"):
+        m = re.search(r'^filename\s*=\s*"([^"]+)"', p.read_text(), re.M)
+        if m:
+            names.add(m.group(1))
+    return names
+
+
+def sync_obsolete_mods():
+    """Add jar names the last commit shipped but the pack no longer does to config/hova/obsolete-mods.txt.
+    hova-early-fixes deletes those from players' mods folders (unsup only deletes files it installed itself)."""
+    import re, subprocess
+    try:
+        tree = subprocess.run(["git", "-C", str(ROOT), "ls-tree", "--name-only", "HEAD", "pack/mods/"],
+                              capture_output=True, text=True, check=True).stdout.split()
+        metas = [f for f in tree if f.endswith(".pw.toml")]
+        batch = subprocess.run(["git", "-C", str(ROOT), "cat-file", "--batch"], input="".join(f"HEAD:{f}\n" for f in metas),
+                               capture_output=True, text=True, check=True).stdout
+        before = {f.split("/")[-1] for f in tree if f.endswith(".jar")} | set(re.findall(r'^filename\s*=\s*"([^"]+)"', batch, re.M))
+    except (OSError, subprocess.CalledProcessError):
+        before = set()
+    lines = OBSOLETE.read_text().splitlines() if OBSOLETE.exists() else []
+    header = [l for l in lines if l.startswith("#")]
+    listed = {l.strip() for l in lines if l.strip() and not l.startswith("#")}
+    cur = current_jar_names()
+    new = sorted((listed | before) - cur)
+    if new != sorted(listed):
+        OBSOLETE.write_text("\n".join(header + new) + "\n")
+        print(f"obsolete-mods.txt: {len(new)} names (+{len(set(new) - listed)})")
+
+
 MENU_LAYOUT = PACK / "config/fancymenu/customization/title_screen_layout.txt"
 
 
@@ -33,7 +69,7 @@ def sync_menu_version():
     import re
     ver = re.search(r'^version\s*=\s*"([^"]+)"', (PACK / "pack.toml").read_text(), re.M).group(1)
     s = MENU_LAYOUT.read_text()
-    new, n = re.subn(r"source = \|\|\|Hova SMP v[^|]*\|\|\|", f"source = |||Hova SMP v{ver}|||", s)
+    new, n = re.subn(r"source = Hova SMP v[^\n]*", f"source = Hova SMP v{ver}", s)
     if n != 1:
         sys.exit(f"Version label not found in {MENU_LAYOUT.name}")
     if new != s:
@@ -43,6 +79,7 @@ def sync_menu_version():
 
 def refresh():
     sync_menu_version()
+    sync_obsolete_mods()
     ignore = set()
     pwi = PACK / ".packwizignore"
     if pwi.exists():

@@ -107,7 +107,7 @@ element {
 
 element {
   interactable = false
-  source = |||Hova SMP v1.0.10|||
+  source = Hova SMP v1.0.10
   source_mode = direct
   shadow = true
   case_mode = normal
@@ -124,10 +124,10 @@ element {
   auto_sizing = false
   sticky_anchor = false
   anchor_point = bottom-right
-  x = -202
-  y = -20
-  width = 200
-  height = 10
+  x = -198
+  y = -22
+  width = 196
+  height = 14
   stay_on_screen = true
   element_loading_requirement_container_identifier = hova-version-label-req-0001
   [loading_requirement_container_meta:hova-version-label-req-0001] = [groups:][instances:]

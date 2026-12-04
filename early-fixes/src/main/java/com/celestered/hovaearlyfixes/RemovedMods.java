@@ -19,19 +19,37 @@ final class RemovedMods {
             "corpse-neoforge-", "gravestone-neoforge-", "gravestone_sable_compat-",
             // Old file names of our own jars (only the current names are in the pack)
             "hova-early-fixes-1.0.1", "hova-taskbar-fix-1.0.0", "hova-taskbar-fix-1.0.1",
-            // (hova-early-fixes-1.0.0.jar from old .mrpacks is left alone: it is already loaded when this runs)
+            // hova-early-fixes-1.0.0.jar (old .mrpacks) is in config/hova/obsolete-mods.txt. It is loaded when this
+            // runs, so Windows may refuse to delete it; that's fine, this jar always restarts the game before it does.
     };
 
     private RemovedMods() {}
 
+    /**
+     * Exact file names of every jar the pack shipped at some point and no longer does (old versions included),
+     * kept up to date by tools/pack_tool.py. Catches leftovers from importing an older .mrpack, such as a second
+     * copy of a mod at its old version, which would stop the game with a duplicate-mod error.
+     */
+    private static final String OBSOLETE_LIST = "config/hova/obsolete-mods.txt";
+
     static void clean() {
         Path mods = Paths.get("mods");
         if (!Files.isDirectory(mods)) return;
+        java.util.Set<String> obsolete = new java.util.HashSet<>();
+        try {
+            for (String line : Files.readAllLines(Paths.get(OBSOLETE_LIST))) {
+                line = line.trim();
+                if (!line.isEmpty() && !line.startsWith("#")) obsolete.add(line.toLowerCase(Locale.ROOT));
+            }
+        } catch (IOException e) {
+            // no list yet (first launch before the updater ran): prefixes only
+        }
         try (DirectoryStream<Path> files = Files.newDirectoryStream(mods, "*.jar")) {
             for (Path f : files) {
                 String name = f.getFileName().toString().toLowerCase(Locale.ROOT);
+                boolean listed = obsolete.contains(name);
                 for (String p : PREFIXES) {
-                    if (name.startsWith(p)) {
+                    if (listed || name.startsWith(p)) {
                         try {
                             Files.delete(f);
                             Log.info("Removed mod that is no longer in the pack: " + f.getFileName());

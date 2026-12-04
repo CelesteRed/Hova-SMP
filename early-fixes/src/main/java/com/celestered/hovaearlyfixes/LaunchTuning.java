@@ -28,6 +28,12 @@ public final class LaunchTuning implements CommandLineProvider {
     public List<String> extraJvmArguments() {
         List<String> args = new ArrayList<>();
         args.add("-Dceleste.earlyfixes.version=" + VERSION);
+        // macOS only lets GLFW (the game window) run on the process's first thread. Launchers pass
+        // -XstartOnFirstThread for that, but the java launcher consumes the flag, so Relauncher's copy of the
+        // command line doesn't have it and the restarted game crashed with "GLFW may only be used on the main thread".
+        if (System.getProperty("os.name", "").toLowerCase(java.util.Locale.ROOT).contains("mac")) {
+            args.add("-XstartOnFirstThread");
+        }
         try {
             Settings settings = Settings.load();
             garbageCollector(settings, args);

@@ -14,8 +14,8 @@ import java.util.concurrent.Future;
 import java.util.concurrent.TimeUnit;
 
 /**
- * Runs in ModLauncher's {@code onLoad}, which always happens before any service's
- * {@code initialize} (where Relauncher would normally restart the game). In order:
+ * Runs when ModLauncher creates this service (before any service's {@code onLoad} or
+ * {@code initialize}, where Relauncher would normally restart the game). In order:
  * <ol>
  *   <li><b>Sodium + NVIDIA fix.</b> On NVIDIA + Windows, Sodium overwrites the process command line
  *   with {@code "net.caffeinemc.sodium / net.minecraft.client.main.Main /"} so the driver stops
@@ -34,7 +34,16 @@ public final class EarlyFixesService implements ITransformationService {
     private static final String EARLY_WINDOW_HANDLER = "net.neoforged.fml.loading.ImmediateWindowHandler";
     private static final long EARLY_WINDOW_TIMEOUT_SECONDS = 10;
 
-    private boolean done;
+    private static boolean done;
+
+    /**
+     * Do the work as soon as ModLauncher creates this service. It creates every service before calling any
+     * {@code onLoad}, so this runs before the old hova-early-fixes-1.0.0.jar (left behind by old .mrpacks, which
+     * unsup never deletes) can restart the game from its own {@code onLoad} without the macOS fix.
+     */
+    public EarlyFixesService() {
+        startup();
+    }
 
     @Override
     public String name() {
@@ -43,6 +52,10 @@ public final class EarlyFixesService implements ITransformationService {
 
     @Override
     public void onLoad(IEnvironment env, Set<String> otherServices) {
+        startup();
+    }
+
+    private static synchronized void startup() {
         if (done) return;
         done = true;
         try {
