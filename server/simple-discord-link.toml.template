@@ -106,13 +106,13 @@
 	#Amount of time to delay messages by before sending them to Minecraft in milliseconds. Too low may make unproxied messages visible and too high will cause noticeable delay.
 	pluralKitCompatMessageDelay = 500
 	#Should SERVER STARTING messages be shown
-	serverStarting = true
+	serverStarting = false
 	#Should SERVER STARTED messages be shown
-	serverStarted = true
+	serverStarted = false
 	#Should SERVER STOPPING messages be shown
-	serverStopping = true
+	serverStopping = false
 	#Should SERVER STOPPED messages be shown
-	serverStopped = true
+	serverStopped = false
 	#Should the chat be relayed
 	playerMessages = true
 	#Should discord messages be relayed to Minecraft
