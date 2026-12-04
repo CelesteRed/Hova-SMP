@@ -1,13 +1,13 @@
 name = "VeinMiner Hotkey"
-filename = "veinminer-client-neoforge-2.14.0+1.21.1.jar"
+filename = "veinminer-client-neoforge-2.14.1+1.21.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/dxa0Bm8m/versions/eyiRGy7h/veinminer-client-neoforge-2.14.0%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/dxa0Bm8m/versions/5yuy75Ma/veinminer-client-neoforge-2.14.1%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "a7269d5a1fd3d66249afff51f44c245c93ef903032e73c8e6503a441e524a3b32b8c765d2b2bb1710885dde2cbc8942fd3e596242142e7a23159ca27b0470de0"
+hash = "d872aafe11001d5a2795ed22419062d23109138c4c3990ef67bfe75d769b770b884db8bbb83ef4cdbd1de1ebc02c8399a2b140120d2a1d2b561115b5a7c78269"
 
 [update]
 [update.modrinth]
 mod-id = "dxa0Bm8m"
-version = "eyiRGy7h"
+version = "5yuy75Ma"

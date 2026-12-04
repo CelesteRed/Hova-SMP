@@ -425,6 +425,10 @@ file = "config/freecam.json5"
 hash = "442d3c73c8d0c64a2445ef0c31b618db0034a2f452bf15751ec337287f34ef0c"
 
 [[files]]
+file = "config/ftbchunks-world.snbt"
+hash = "cda1b07a30156cf9ac0ad6d65883d9e9e19f2aaa1ca9c3a9e5a3fe143c25f06a"
+
+[[files]]
 file = "config/grindenchantments/client.json"
 hash = "78c0d55ed3f0483c0a6cb93105257b69cab5237a913dca1aff4418dd9b7ffd15"
 
@@ -1302,6 +1306,31 @@ hash = "184c6768f11e0c33c22c104397ad559c5b9337c709d1d05c8e9c93891dcddaee"
 metafile = true
 
 [[files]]
+file = "mods/ftb-chunks-sable-aerospace.pw.toml"
+hash = "2001df493febbb65b823cc435da6707d2883592024283a546a3b3642109a7dd4"
+metafile = true
+
+[[files]]
+file = "mods/ftb-chunks.pw.toml"
+hash = "ef80bb6b5abbfc92fd47b9e4a9f46fa921a4bb6eae69d290d8ec7b1c921c0fb9"
+metafile = true
+
+[[files]]
+file = "mods/ftb-essentials.pw.toml"
+hash = "dc7d09eae6aa0f34024865a844007925abd29283338a3db99a4f3a4a7eadab65"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library.pw.toml"
+hash = "e8bbbc33a31248660000353eadee9f86dd4c0bf3f589f2dc0ea593115a8bcd12"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams.pw.toml"
+hash = "4f37c421f9e5247ae7695dc9d369e49b09eae02c25d6efa553dd11b10d5b0eaa"
+metafile = true
+
+[[files]]
 file = "mods/geckolib.pw.toml"
 hash = "0a933e834f0f816c326d0abeafaf1aa60310e2a5bc89bc67826cd1ffffce19c9"
 metafile = true
@@ -1332,7 +1361,7 @@ hash = "4a6948a575816cd1eb037fe97e5c26bc494ed831cfe1df1ae1223da4aa1e41eb"
 
 [[files]]
 file = "mods/hova-server-fixes-1.0.0.jar"
-hash = "03f6a69dac62d38e6b4e866f963889bd350de8a27d9dfc64dfd0866165bf61e9"
+hash = "6a9017d5875f94832e07c324eff16581a5657b534e25e747c89668eb1747f4eb"
 
 [[files]]
 file = "mods/hova-taskbar-fix-1.0.2.jar"
@@ -1654,12 +1683,12 @@ metafile = true
 
 [[files]]
 file = "mods/veinminer-client.pw.toml"
-hash = "8917fa65eb1a9112947e9472aad3fbde4e16a0422a572053c681c0f1bb258a21"
+hash = "1e5b0b3b4bd531b6528d71c3f15a51591ca79589d22d08567aec31cfa813e64e"
 metafile = true
 
 [[files]]
 file = "mods/veinminer.pw.toml"
-hash = "787f466d0c45149b76cca4c642820c4d1951211ae5d86a8fd358f0ad87f5176a"
+hash = "9fb268229d67cf4617f376ed5d0a516a7a97682736de8eb917d29d96080cdd93"
 metafile = true
 
 [[files]]

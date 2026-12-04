@@ -1,0 +1,9 @@
+# From FTB's official Maven (FTB mods are not on Modrinth; All Rights Reserved, so the jar is downloaded, not bundled)
+name = "FTB Chunks"
+filename = "ftb-chunks-neoforge-2101.1.24.jar"
+side = "both"
+
+[download]
+url = "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-chunks-neoforge/2101.1.24/ftb-chunks-neoforge-2101.1.24.jar"
+hash-format = "sha512"
+hash = "32863489f1cfc3d2e34a440e35cbf304e94cefa97b3575936439324f97f17a927115595c168b0343dc1f5db105c0717091a089a6c018dc25440e76494bbee2f0"

@@ -2,7 +2,7 @@
 # Builds hova-server-fixes-<version>.jar into server-fixes/build/ (and pack/mods, so singleplayer gets it too).
 # Uses the Windows JDK 21 and libraries the Modrinth App already downloaded. Then: python3 tools/pack_tool.py refresh
 set -euo pipefail
-VERSION=1.1.0
+VERSION=1.2.0
 HERE="$(cd "$(dirname "$0")" && pwd)"
 JDK="/mnt/c/Program Files/Eclipse Adoptium/jdk-21.0.10.7-hotspot/bin"
 L=/mnt/c/Users/celes/AppData/Roaming/ModrinthApp/meta/libraries

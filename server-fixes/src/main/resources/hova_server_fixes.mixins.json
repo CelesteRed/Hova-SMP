@@ -10,5 +10,8 @@
   "injectors": {
     "defaultRequire": 0
   },
-  "plugin": "com.celestered.hovaserverfixes.mixin.HovaMixinPlugin"
+  "plugin": "com.celestered.hovaserverfixes.mixin.HovaMixinPlugin",
+  "client": [
+    "FtbChunksKeyMixin"
+  ]
 }
