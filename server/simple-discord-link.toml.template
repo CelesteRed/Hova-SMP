@@ -58,9 +58,9 @@
 		#REQUIRED! The ID of the channel to post in and relay messages from. This is still needed, even in webhook mode
 		chatChannelID = "1541903578204209262"
 		#If this ID is set, event messages will be posted in this channel instead of the chat channel
-		eventsChannelID = "0"
+		eventsChannelID = "1577500399500263434"
 		#If this ID is set, console messages sent after the bot started will be relayed here
-		consoleChannelID = "1577500399500263434"
+		consoleChannelID = "0"
 
 	#Config relating to the discord Webhooks to use with the mod
 	[channelsAndWebhooks.webhooks]
@@ -88,7 +88,7 @@
 	#Convert Discord to MC, and MC to Discord Formatting
 	formatting = true
 	#Should console messages be sent to the Console Channel
-	sendConsoleMessages = true
+	sendConsoleMessages = false
 	#Should IPs be shown as [REDACTED] when the console is relayed to discord?
 	hideIpsInConsoleRelay = true
 	#Add your own Avatar service URL here. Use {uuid} to replace the player ID in the URL
@@ -96,9 +96,9 @@
 	#The type of image to use as the player icon in messages. Valid entries are: AVATAR, HEAD, BODY, COMBO, CUSTOM
 	playerAvatarType = "HEAD"
 	#Should messages sent with TellRaw be sent to discord as a chat? (Experimental)
-	relayTellRaw = true
+	relayTellRaw = false
 	#Should the entire command executed be relayed to discord, or only the name of the command
-	relayFullCommands = false
+	relayFullCommands = true
 	#Should messages from bots be relayed
 	ignoreBots = true
 	#Compatibility with PluralKit (can introduce a very slight delay in messages being sent from Discord to Minecraft)
@@ -128,7 +128,7 @@
 	#Should Messages from the /say command be posted
 	sendSayCommand = true
 	#Should commands be posted to discord
-	broadcastCommands = false
+	broadcastCommands = true
 	#Should whitelist changes be posted to discord
 	whitelistChanged = false
 	#Commands that should not be broadcast to discord
@@ -184,7 +184,7 @@
 	#Control where START messages are delivered
 	[messageDestinations.start]
 		#The Channel the message will be delivered to. Valid entries are CHAT, EVENT, CONSOLE, OVERRIDE
-		channel = "EVENT"
+		channel = "CHAT"
 		#Should the message be sent using EMBED style messages
 		useEmbed = false
 		#Embed Layout to use
@@ -195,7 +195,7 @@
 	#Control where STOP messages are delivered
 	[messageDestinations.stop]
 		#The Channel the message will be delivered to. Valid entries are CHAT, EVENT, CONSOLE, OVERRIDE
-		channel = "EVENT"
+		channel = "CHAT"
 		#Should the message be sent using EMBED style messages
 		useEmbed = false
 		#Embed Layout to use
