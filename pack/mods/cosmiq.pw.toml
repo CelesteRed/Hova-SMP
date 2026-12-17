@@ -1,0 +1,13 @@
+name = "Cosmiq"
+filename = "cosmiq-0.5.10-1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Z8flCJAP/versions/oFuA1FD6/cosmiq-0.5.10-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "324b57b3059ea20517813a84882be7e8bf7e631b2edc936070d064c30a861a8c484606751132917871d5d19e9a70100c7ef6f02051e3e501875392c5342fc4cc"
+
+[update]
+[update.modrinth]
+mod-id = "Z8flCJAP"
+version = "oFuA1FD6"

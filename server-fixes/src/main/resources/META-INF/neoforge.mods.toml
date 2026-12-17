@@ -4,10 +4,10 @@ license = "MIT"
 
 [[mods]]
 modId = "hova_server_fixes"
-version = "1.3.0"
+version = "1.4.0"
 displayName = "Hova Server Fixes"
 authors = "CelesteRed"
-description = "Fixes for the Hova SMP server: stops Sable crashing autosaves on removed ragdoll bodies, and stops waystones being sent to everyone as Xaero waypoints."
+description = "Fixes for Hova SMP: Sable autosave crash, no waystone waypoints for everyone, admin-only command log in Discord, FTB map key, and Cosmiq menu support (Join Server, pack version, Lodestone menu crash)."
 
 [[mixins]]
 config = "hova_server_fixes.mixins.json"

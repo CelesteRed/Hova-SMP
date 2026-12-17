@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Builds hova-server-fixes-<version>.jar into server-fixes/build/ (and pack/mods, so singleplayer gets it too).
-# Uses the Windows JDK 21 and libraries the Modrinth App already downloaded. Then: python3 tools/pack_tool.py refresh
+# Uses the Windows JDK 21 and libraries the Modrinth App already downloaded (incl. NeoForge 21.1.267, for the client mixins). Then: python3 tools/pack_tool.py refresh
 set -euo pipefail
-VERSION=1.3.0
+VERSION=1.4.0
 HERE="$(cd "$(dirname "$0")" && pwd)"
 JDK="/mnt/c/Program Files/Eclipse Adoptium/jdk-21.0.10.7-hotspot/bin"
 L=/mnt/c/Users/celes/AppData/Roaming/ModrinthApp/meta/libraries
@@ -22,7 +22,17 @@ for j in net/neoforged/fancymodloader/loader/4.0.45/loader-4.0.45.jar \
          org/joml/joml/1.10.8/joml-1.10.8.jar \
          net/fabricmc/sponge-mixin/0.15.4+mixin.0.8.7/sponge-mixin-0.15.4+mixin.0.8.7.jar \
          org/ow2/asm/asm-tree/9.9/asm-tree-9.9.jar \
-         org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar; do
+         org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar \
+         net/neoforged/neoforge/21.1.267/neoforge-21.1.267-client.jar \
+         net/neoforged/neoforge/21.1.267/neoforge-21.1.267-universal.jar \
+         net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar \
+         net/neoforged/bus/8.0.5/bus-8.0.5.jar \
+         com/mojang/brigadier/1.3.10/brigadier-1.3.10.jar \
+         com/mojang/datafixerupper/8.0.16/datafixerupper-8.0.16.jar \
+         com/mojang/authlib/6.0.54/authlib-6.0.54.jar \
+         com/mojang/logging/1.2.7/logging-1.2.7.jar \
+         com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar \
+         it/unimi/dsi/fastutil/8.5.12/fastutil-8.5.12.jar; do
   CP="$CP;$(wslpath -w "$L/$j")"
 done
 B="$HERE/build"; rm -rf "$B/classes"; mkdir -p "$B/classes"

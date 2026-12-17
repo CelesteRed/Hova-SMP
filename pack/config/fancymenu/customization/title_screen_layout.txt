@@ -107,7 +107,7 @@ element {
 
 element {
   interactable = false
-  source = Hova SMP v1.0.10
+  source = Hova SMP v1.0.11
   source_mode = direct
   shadow = true
   case_mode = normal

@@ -12,7 +12,10 @@
   },
   "plugin": "com.celestered.hovaserverfixes.mixin.HovaMixinPlugin",
   "client": [
-    "FtbChunksKeyMixin"
+    "FtbChunksKeyMixin",
+    "CosmiqTitleScreenMixin",
+    "PackVersionBrandingMixin",
+    "LodestoneMenuCameraMixin"
   ],
   "server": [
     "SdlinkCommandFilterMixin"

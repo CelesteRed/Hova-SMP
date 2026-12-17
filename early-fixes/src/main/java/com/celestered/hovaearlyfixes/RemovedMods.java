@@ -15,7 +15,9 @@ import java.util.Locale;
 final class RemovedMods {
     /** Lowercase filename prefixes of mods that are no longer part of Hova SMP. Add a prefix here when a mod is removed from the pack. */
     private static final String[] PREFIXES = {
-            // 1.0.2: replaced by Sable: Ragdoll Corpse (they all grabbed death drops)
+            // 1.0.2: replaced by Sable: Ragdoll Corpse (they all grabbed death drops). GraveStone and its Sable patch came
+            // back in 1.0.11; the pack saves them as gravestone-mod-neoforge-*.jar and gravestone-sable-compat-*.jar so
+            // these prefixes (also in every older copy of this jar) never match them.
             "corpse-neoforge-", "gravestone-neoforge-", "gravestone_sable_compat-",
             // Old file names of our own jars (only the current names are in the pack)
             "hova-early-fixes-1.0.1", "hova-taskbar-fix-1.0.0", "hova-taskbar-fix-1.0.1",

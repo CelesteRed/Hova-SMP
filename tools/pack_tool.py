@@ -75,6 +75,11 @@ def sync_menu_version():
     if new != s:
         MENU_LAYOUT.write_text(new)
         print(f"Main menu label -> Hova SMP v{ver}")
+    # Cosmiq replaces the title screen, so FancyMenu's label isn't shown there; hova-server-fixes draws the
+    # label on Cosmiq's menu from this file instead.
+    vfile = PACK / "config/hova/pack-version.txt"
+    if not vfile.exists() or vfile.read_text().strip() != ver:
+        vfile.write_text(ver + "\n")
 
 
 def refresh():

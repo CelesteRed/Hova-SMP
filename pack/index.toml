@@ -390,7 +390,7 @@ hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "970ce81112f4e80984c41111c1f948584c89491555def78e3dbf525cd103377e"
+hash = "5061814e4f62a4f84c442767286474699b27f20d32f89f43ae61b2133a10095d"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -429,6 +429,14 @@ file = "config/ftbchunks-world.snbt"
 hash = "cda1b07a30156cf9ac0ad6d65883d9e9e19f2aaa1ca9c3a9e5a3fe143c25f06a"
 
 [[files]]
+file = "config/gravestone-client.toml"
+hash = "6509ae4ffdec69d81c54f5d52e42c6d7d507b68bd019e658486b37908c1a7ed8"
+
+[[files]]
+file = "config/gravestone-server.toml"
+hash = "d6bee13ae45904562fc651630ce48fa4e70cd3853fe2f488403c9b67d0c74c2a"
+
+[[files]]
 file = "config/grindenchantments/client.json"
 hash = "78c0d55ed3f0483c0a6cb93105257b69cab5237a913dca1aff4418dd9b7ffd15"
 
@@ -442,7 +450,11 @@ hash = "6038448f3571796bca38e824d8aa7e90e569053764cbbe16723705966ffb594b"
 
 [[files]]
 file = "config/hova/obsolete-mods.txt"
-hash = "ff8f14df5c2254b8c14034b2b106943b45cf05e83d946a5b204fc926ebe65ef4"
+hash = "1e4674901101b526fea84c386d26ae3ce5c7ffa81986d0489c1b955efd720e2f"
+
+[[files]]
+file = "config/hova/pack-version.txt"
+hash = "3b106e2ff87e58ed45b369d41f5f084a182052044b89bb9ff58ada97e206627f"
 
 [[files]]
 file = "config/idas-neoforge-1_21.toml"
@@ -605,14 +617,6 @@ file = "config/quark-common.toml"
 hash = "9d3d854630fa12d6f4ddf124c00c0e0b3578c792bc97fde7b58df19fe09b5c47"
 
 [[files]]
-file = "config/ragdoll_corpse-common.toml"
-hash = "db4960228ca752a3ccc671d59a5547543c6624da547a7ffd23f31d4a12d70c37"
-
-[[files]]
-file = "config/ragdoll_reactions-server.toml"
-hash = "86a3c31e7778b230cfde46c8da6d6990bd34ba4fbbed05983c98db5ee8355815"
-
-[[files]]
 file = "config/relauncher/config.cfg"
 hash = "60eb3acc1cd4d4ee681cade23343755a993c1b83c7984207c32e63aaca3b4426"
 
@@ -639,14 +643,6 @@ hash = "43d5cdfc1997a8aaabfc301e746b773319999d348661a1a7a04b37a70fda93c1"
 [[files]]
 file = "config/sable-server.toml"
 hash = "9c3e9012ea23ca1449fdfc7df7a8134d4f0f2eacc46f8f8c1ab9ccb2b4510783"
-
-[[files]]
-file = "config/sable_player_ragdoll-client.toml"
-hash = "ba2fc82938fa99ce48435c574cdd542aff177dd79846828c630447fc9ecc860c"
-
-[[files]]
-file = "config/sable_player_ragdoll-server.toml"
-hash = "9711d78602d6c0b405caedb8ce2236524d806116c8e8b28baa34c8fc19cc1b65"
 
 [[files]]
 file = "config/serilum/collective.json"
@@ -1030,6 +1026,11 @@ hash = "65c8086d2ec3d39acc7bd36c7a0306ccc43b602b38fa07d13291bc478ef7dfff"
 metafile = true
 
 [[files]]
+file = "mods/cosmiq.pw.toml"
+hash = "45de04eccf9e1b6bcda3d18bca728df1294c0a49e94cb04f79183016228d0020"
+metafile = true
+
+[[files]]
 file = "mods/craterlib.pw.toml"
 hash = "810e0b130095f09c0a2a488316e5f7d89a4038a25c704c78b6d6f1fe42090c8a"
 metafile = true
@@ -1345,6 +1346,16 @@ hash = "e53646f88aeb6bd54c38db50da972abdac91e83c145a8f974107b0ca103b15bc"
 metafile = true
 
 [[files]]
+file = "mods/gravestone-and-sable-compatibility-patch.pw.toml"
+hash = "40c6466d1675fbea704170b5a7cd82e3773094667f0e012c7570c2772ac4bd10"
+metafile = true
+
+[[files]]
+file = "mods/gravestone-mod.pw.toml"
+hash = "147bd3c5777a9993729c7d2c80e5ca525e08596824a6965db8f0d68cb4b28206"
+metafile = true
+
+[[files]]
 file = "mods/grim-kingdoms-lost-structures-ruins-vanilla-edition.pw.toml"
 hash = "45214ae1279a5cac81fcb8396870e2b299e8245b68da829b12f85f26441da098"
 metafile = true
@@ -1365,7 +1376,7 @@ hash = "8b75214b511ab49bc553ae2b188fc70ea7ba771f59c3079df4a3dc820d947f26"
 
 [[files]]
 file = "mods/hova-server-fixes-1.0.0.jar"
-hash = "7b958ec7b76d1191a381d0f85dfb7ba0985d8dca77c7f2a22dabf0a9415903aa"
+hash = "fc6defac9dc34251d1ef042c48f033e47c0d02271cbd008038bb5e6378669d5d"
 
 [[files]]
 file = "mods/hova-taskbar-fix-1.0.2.jar"
@@ -1374,6 +1385,11 @@ hash = "11663e293a6033eb6d6d19ec82e8c4dbea2bf0f3125e9b62a9387586067dd49c"
 [[files]]
 file = "mods/hypertube.pw.toml"
 hash = "f99e6cbd5e3f1838515edb52d3bce03c015fcabf4e160328a046816bebadba8e"
+metafile = true
+
+[[files]]
+file = "mods/icys-better-horses.pw.toml"
+hash = "d3047b5517cbe741111e185d8f1a6f246abd7d01f5197bb82e5c8fe693af2e0b"
 metafile = true
 
 [[files]]
@@ -1389,6 +1405,11 @@ metafile = true
 [[files]]
 file = "mods/integrated-api.pw.toml"
 hash = "2006d93b750930a88d26709981818a3b8b14dfa3b0e8d0f05d0532d3475ee80b"
+metafile = true
+
+[[files]]
+file = "mods/invtools-inventory-rollback.pw.toml"
+hash = "ab2456be424084a2bc95db1aea53c8879d4682e28c8dbfac86853444feaf1f65"
 metafile = true
 
 [[files]]
@@ -1464,6 +1485,11 @@ metafile = true
 [[files]]
 file = "mods/mns-moogs-nether-structures.pw.toml"
 hash = "79239b5a547be0fae2e8f2a96b2807f538b416a47fcca57233058ca1ec92c2c9"
+metafile = true
+
+[[files]]
+file = "mods/modonomicon.pw.toml"
+hash = "baffe975cc50a52d106aa2449dc539f000b339419f5527d85b7fc840efaf9cc1"
 metafile = true
 
 [[files]]
@@ -1547,11 +1573,6 @@ hash = "d22d14965fb93e68529f7b0861c11179b866e5c83a1cd5d394a8bf813653446b"
 metafile = true
 
 [[files]]
-file = "mods/ragdoll-reactions.pw.toml"
-hash = "d9091100ab33ec6ecdc9f56ccab9e71d2449a0d6809a478ac3c3bb6aaa2465f4"
-metafile = true
-
-[[files]]
 file = "mods/relauncher.pw.toml"
 hash = "9aec03dbe5b6d55982ff5924ac93851c52a6950041f3e3ecc787294f5a34628e"
 metafile = true
@@ -1589,16 +1610,6 @@ metafile = true
 [[files]]
 file = "mods/rpl.pw.toml"
 hash = "7815e5a589de0c02a62ae83590e1f75f4d0c269e48f2435ce2ac448976ddf49f"
-metafile = true
-
-[[files]]
-file = "mods/sable-ragdoll-corpse.pw.toml"
-hash = "9c418d8a79d2e1cbe199b2e1e78d36dd51e18a0858c7de90de4e64ac7dc5484f"
-metafile = true
-
-[[files]]
-file = "mods/sable-ragdolls.pw.toml"
-hash = "b3ed49355ebdaebfecc279916f873901b57ee9f10e8b7a50c3a46d41ce28df96"
 metafile = true
 
 [[files]]

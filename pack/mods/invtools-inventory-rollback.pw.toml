@@ -1,0 +1,13 @@
+name = "INVTOOLS - Inventory Rollback"
+filename = "invtools-neoforge-1.21.1-3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/b5wMvsjj/versions/W7BueE4E/invtools-neoforge-1.21.1-3.0.jar"
+hash-format = "sha512"
+hash = "e88de8a595d1e0615382dd8eee5ef0d4419fb26ffabd6062a316b1eb79315fde5a1908f85d19edf2b7eab614e88818cf846671099d5fd0264132c7db6a6cf22e"
+
+[update]
+[update.modrinth]
+mod-id = "b5wMvsjj"
+version = "W7BueE4E"
