@@ -2,6 +2,7 @@
 # hova-early-fixes deletes these from mods/ on launch (leftovers from importing an older .mrpack).
 corpse-neoforge-1.21.1-1.1.22.jar
 cosmiq-0.5.10-1.21.1-neoforge.jar
+cosmiq-0.6.0-1.21.1-neoforge.jar
 gravestone-neoforge-1.21.1-1.0.40.jar
 gravestone_sable_compat-1.0.0.jar
 hova-early-fixes-1.0.0.jar
