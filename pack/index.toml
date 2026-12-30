@@ -390,7 +390,7 @@ hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "fb776da83f7f46c36987db72b40b81ee9f7d8b6b5b2de734bb5ef8f82bd67eac"
+hash = "22b2c1c416fce32c0cb1c33c8c19485e284882ba56674c881aec8449b45c1abc"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -450,11 +450,11 @@ hash = "6038448f3571796bca38e824d8aa7e90e569053764cbbe16723705966ffb594b"
 
 [[files]]
 file = "config/hova/obsolete-mods.txt"
-hash = "cdc5ccdc35bfe9eef346ca56bec7bb99a72aac947ede49646b5311708b1b2682"
+hash = "ba3fa340d0a54954c4ae5049f3cd77443f27ed79b2b10e4d203399914ed25d1c"
 
 [[files]]
 file = "config/hova/pack-version.txt"
-hash = "77123b8e4bdbd54505bf6e8021527ac60281602a06fe307564532c4dba39dbca"
+hash = "1e5b51cde515396a9fa762909cf8ca6584ccc564b325d2eebeea76175fe95c4d"
 
 [[files]]
 file = "config/idas-neoforge-1_21.toml"
@@ -1027,7 +1027,7 @@ metafile = true
 
 [[files]]
 file = "mods/cosmiq.pw.toml"
-hash = "5744421187204fc3015337f56236c8ec37126d32b3fd2e8adb1286642069e49e"
+hash = "3ee9f3f1381c4aed68c6cacbeb8bc63aa15eb6b7850c27bb21fbc0a11296f757"
 metafile = true
 
 [[files]]
@@ -1389,7 +1389,7 @@ metafile = true
 
 [[files]]
 file = "mods/icys-better-horses.pw.toml"
-hash = "d3047b5517cbe741111e185d8f1a6f246abd7d01f5197bb82e5c8fe693af2e0b"
+hash = "4d4e9cd92cb5e4c6cae441f780acb79a74184fd9215e94354ccc2b57384e9a89"
 metafile = true
 
 [[files]]
