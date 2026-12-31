@@ -126,13 +126,13 @@
 	#Should Death Announcements be posted. Valid values are ALWAYS, NEVER or GAMERULE
 	deathMessages = "NEVER"
 	#Should Messages from the /say command be posted
-	sendSayCommand = true
+	sendSayCommand = false
 	#Should commands be posted to discord
 	broadcastCommands = true
 	#Should whitelist changes be posted to discord
 	whitelistChanged = false
 	#Commands that should not be broadcast to discord
-	ignoredCommands = ["particle", "login", "execute", "sdconfigeditor"]
+	ignoredCommands = ["particle", "login", "execute", "sdconfigeditor", "say", "me"]
 	#Allow mentioning discord roles and users from Minecraft Chat
 	allowMentionsFromChat = false
 
@@ -343,7 +343,10 @@
 	#Enable the filter system
 	enabled = true
 	#List of entries to process
-	entries = []
+	entries = [
+		{ target = "CHAT", ignoreConsole = true, appliesTo = "DISCORD", search = "The server will restart in", replace = "", searchMode = "CONTAINS", action = "IGNORE" },
+		{ target = "CHAT", ignoreConsole = true, appliesTo = "DISCORD", search = "Starting a server backup", replace = "", searchMode = "CONTAINS", action = "IGNORE" }
+	]
 	#Ignore messages sent from certain threads. Enable debug logging to see what thread the message is from
 	ignoredThreads = []
 
